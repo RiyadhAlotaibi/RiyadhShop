@@ -24,7 +24,7 @@
 <p align="center">
   <a href="https://github.com/RiyadhAlotaibi/RiyadhShop/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/RiyadhAlotaibi/RiyadhShop/actions/workflows/ci.yml/badge.svg"></a>
   <a href="https://github.com/RiyadhAlotaibi/RiyadhShop/actions/workflows/pages.yml"><img alt="Pages" src="https://github.com/RiyadhAlotaibi/RiyadhShop/actions/workflows/pages.yml/badge.svg"></a>
-  <img alt="Node" src="https://img.shields.io/badge/node-%3E%3D20-3c873a">
+  <img alt="Node" src="https://img.shields.io/badge/node-%3E%3D22-3c873a">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-a47e4f">
 </p>
 
@@ -105,7 +105,7 @@ start over.
 
 ## Quick start
 
-Requires Node.js 20 or newer.
+Requires Node.js 22 or newer.
 
 ```bash
 git clone https://github.com/RiyadhAlotaibi/RiyadhShop.git
