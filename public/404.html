@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<!--
+  RiyadhShop - a complete open-source e-commerce store
+  Copyright (c) 2026 Riyadh Alotaibi (https://github.com/RiyadhAlotaibi)
+  Licensed under the MIT License. See LICENSE in the project root.
+-->
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page not found - RiyadhShop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Inter:wght@400;500;600&family=Instrument+Serif&display=swap">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body {
+      font-family: Inter, 'IBM Plex Sans Arabic', system-ui, sans-serif;
+      color: #141414; background: #ffffff;
+      display: grid; place-items: center; padding: 32px;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 560px; width: 100%; text-align: center; }
+    .brand { font-family: 'Instrument Serif', serif; font-size: 26px; letter-spacing: -0.01em; color: #141414; text-decoration: none; }
+    .brand b { color: #a47e4f; font-weight: 400; }
+    .code {
+      font-family: 'Instrument Serif', serif; font-size: clamp(110px, 26vw, 190px); line-height: 1;
+      margin: 36px 0 8px; letter-spacing: -0.04em;
+      background: linear-gradient(180deg, #141414 0%, #a47e4f 120%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    h1 { font-size: 22px; font-weight: 600; margin: 0 0 10px; }
+    p { color: #6b6b6b; line-height: 1.65; margin: 0 0 6px; }
+    .ar { font-family: 'IBM Plex Sans Arabic', sans-serif; margin-top: 22px; padding-top: 22px; border-top: 1px solid #ececea; }
+    .ar h1 { font-size: 20px; }
+    .actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 30px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 22px; border-radius: 999px;
+      font: 500 14px Inter, 'IBM Plex Sans Arabic', sans-serif; text-decoration: none; transition: transform .15s ease, background .15s ease;
+    }
+    .btn.primary { background: #141414; color: #fff; }
+    .btn.primary:hover { background: #2b2b2b; transform: translateY(-1px); }
+    .btn.ghost { border: 1px solid #e3e3df; color: #141414; }
+    .btn.ghost:hover { background: #f7f7f5; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="brand" href="/" data-home>Riyadh<b>Shop</b></a>
+    <div class="code" aria-hidden="true">404</div>
+    <h1>This page could not be found</h1>
+    <p>The link may be broken or the page may have moved. Everything in the store is one click away.</p>
+    <div class="ar" dir="rtl" lang="ar">
+      <h1>الصفحة غير موجودة</h1>
+      <p>قد يكون الرابط غير صحيح أو أن الصفحة نقلت. كل منتجات المتجر على بعد نقرة واحدة.</p>
+    </div>
+    <div class="actions">
+      <a class="btn primary" href="/" data-home>Back to the store - العودة للمتجر</a>
+      <a class="btn ghost" href="/#/shop" data-home-shop>Browse products - تصفح المنتجات</a>
+    </div>
+  </main>
+</body>
+</html>

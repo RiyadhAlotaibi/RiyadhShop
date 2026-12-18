@@ -1,0 +1,8 @@
+# RiyadhShop - a complete open-source e-commerce store
+# Copyright (c) 2026 Riyadh Alotaibi (https://github.com/RiyadhAlotaibi)
+# Licensed under the MIT License. See LICENSE in the project root.
+
+Contact: https://github.com/RiyadhAlotaibi/RiyadhShop/security/advisories/new
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: en, ar
+Policy: https://github.com/RiyadhAlotaibi/RiyadhShop/blob/main/SECURITY.md

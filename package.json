@@ -1,0 +1,32 @@
+{
+  "name": "riyadhshop",
+  "version": "1.0.0",
+  "description": "A complete open-source e-commerce store: catalogue, cart, checkout with Stripe test mode or demo payments, reviews, likes and a full admin panel.",
+  "license": "MIT",
+  "author": "Riyadh Alotaibi (https://github.com/RiyadhAlotaibi)",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node scripts/seed.js --reset",
+    "build:static": "node scripts/build-static.js",
+    "lint": "eslint .",
+    "test": "node --test test/*.test.js",
+    "preview:static": "npm run build:static && node scripts/serve-static.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "express": "^4.22.3",
+    "sql.js": "^1.17.0",
+    "stripe": "^23.4.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0"
+  }
+}
