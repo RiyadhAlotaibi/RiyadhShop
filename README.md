@@ -6,19 +6,19 @@
 
 <h1 align="center">RiyadhShop</h1>
 
-<p align="center">
-  A complete open-source e-commerce store with a premium, airy design, full Arabic and English support,<br>
-  Stripe test-mode checkout, reviews and likes, a real admin panel and a hardened security layer.
+<p align="center" dir="rtl">
+  متجر إلكتروني متكامل ومفتوح المصدر بتصميم فاخر ورحب، ودعم كامل للعربية والإنجليزية،<br>
+  ودفع عبر Stripe في وضع الاختبار (test mode)، وتقييمات وإعجابات، ولوحة إدارة حقيقية، وطبقة أمان محصنة.
 </p>
 
-<p align="center">
-  <a href="https://riyadhalotaibi.github.io/RiyadhShop/"><b>Live demo</b></a>
+<p align="center" dir="rtl">
+  <a href="https://riyadhalotaibi.github.io/RiyadhShop/"><b>تجربة مباشرة</b></a>
   &nbsp;|&nbsp;
-  <a href="#quick-start">Quick start</a>
+  <a href="#البدء-السريع">البدء السريع</a>
   &nbsp;|&nbsp;
-  <a href="#features">Features</a>
+  <a href="#المزايا">المزايا</a>
   &nbsp;|&nbsp;
-  <a href="SECURITY.md">Security</a>
+  <a href="SECURITY.md">الأمان</a>
 </p>
 
 <p align="center">
@@ -28,84 +28,88 @@
   <img alt="License" src="https://img.shields.io/badge/license-MIT-a47e4f">
 </p>
 
-![RiyadhShop home page](docs/screenshots/home.png)
+![الصفحة الرئيسية لمتجر RiyadhShop](docs/screenshots/home.png)
 
-## Live demo
+<div dir="rtl">
 
-**[riyadhalotaibi.github.io/RiyadhShop](https://riyadhalotaibi.github.io/RiyadhShop/)** runs the whole store in your browser:
-the same API and database schema run on SQLite compiled to WebAssembly (sql.js), and your data stays in your
-browser (IndexedDB). Sign up, buy, review, like and open the admin panel. Use **Reset demo** in the top bar to
-start over.
+## تجربة مباشرة
 
-> **Demo accounts (demo only, never use these in production):**
-> admin `admin@riyadhshop.test` / `admin1234`, customer `customer@riyadhshop.test` / `customer1234`.
-> The sign-in page has one-click buttons for both.
+يشغّل موقع **[riyadhalotaibi.github.io/RiyadhShop](https://riyadhalotaibi.github.io/RiyadhShop/)** المتجر كاملا داخل متصفحك:
+تعمل واجهة API نفسها ومخطط قاعدة البيانات نفسه فوق SQLite مترجمة إلى WebAssembly (sql.js)، وتبقى بياناتك داخل
+متصفحك (IndexedDB). أنشئ حسابا، واشتر، واكتب تقييما، وسجّل إعجابك، وافتح لوحة الإدارة. وللبدء من جديد استخدم
+زر **إعادة ضبط التجربة** (Reset demo) في الشريط العلوي.
 
-## Screenshots
+> **حسابات تجريبية (للنسخة التجريبية فقط، ولا تستخدمها أبدا في بيئة الإنتاج):**
+> المشرف `admin@riyadhshop.test` / `admin1234`، والعميل `customer@riyadhshop.test` / `customer1234`.
+> وتضم صفحة تسجيل الدخول زرا للدخول بنقرة واحدة لكل منهما.
 
-| Product page | Checkout and payment |
+## لقطات الشاشة
+
+| صفحة المنتج | إتمام الطلب والدفع |
 | --- | --- |
-| ![Product page](docs/screenshots/product.png) | ![Checkout](docs/screenshots/checkout.png) |
+| ![صفحة المنتج](docs/screenshots/product.png) | ![إتمام الطلب](docs/screenshots/checkout.png) |
 
-| Admin dashboard | Admin products |
+| لوحة متابعة الإدارة | إدارة المنتجات |
 | --- | --- |
-| ![Admin dashboard](docs/screenshots/admin-dashboard.png) | ![Admin products](docs/screenshots/admin-products.png) |
+| ![لوحة متابعة الإدارة](docs/screenshots/admin-dashboard.png) | ![إدارة المنتجات](docs/screenshots/admin-products.png) |
 
-| Top 10 reviews | Shop with filters |
+| أفضل 10 تقييمات | المتجر مع عوامل التصفية |
 | --- | --- |
-| ![Top reviews](docs/screenshots/top-reviews.png) | ![Shop](docs/screenshots/shop.png) |
+| ![أفضل التقييمات](docs/screenshots/top-reviews.png) | ![المتجر](docs/screenshots/shop.png) |
 
 <p align="center">
-  <img src="docs/screenshots/mobile-ar-home.png" width="250" alt="Arabic home on mobile">
+  <img src="docs/screenshots/mobile-ar-home.png" width="250" alt="الصفحة الرئيسية بالعربية على الجوال">
   &nbsp;
-  <img src="docs/screenshots/mobile-ar-product.png" width="250" alt="Arabic product page on mobile">
+  <img src="docs/screenshots/mobile-ar-product.png" width="250" alt="صفحة منتج بالعربية على الجوال">
   &nbsp;
-  <img src="docs/screenshots/mobile-en-home.png" width="250" alt="English home on mobile">
+  <img src="docs/screenshots/mobile-en-home.png" width="250" alt="الصفحة الرئيسية بالإنجليزية على الجوال">
 </p>
 
-## Features
+## المزايا
 
-**Storefront**
-- Catalogue of 26 products in 5 categories with real photography
-- Search, category filter, price range and sorting (featured, newest, price, rating, popularity)
-- Product pages with stock status, related products, reviews and comments
-- Slide-out cart and a full cart page, free shipping over SAR 300
-- Arabic and English with a full right-to-left layout, switchable at any time
-- Responsive from phones to wide screens
+**واجهة المتجر**
+- كتالوج من 26 منتجا في 5 فئات، بصور فوتوغرافية حقيقية
+- البحث، والتصفية حسب الفئة، ونطاق السعر، والترتيب (المميزة، الأحدث، السعر، التقييم، الشعبية)
+- صفحات منتجات تعرض حالة المخزون، والمنتجات ذات الصلة، والتقييمات، والتعليقات
+- سلة جانبية منزلقة وصفحة سلة كاملة، وشحن مجاني للطلبات فوق SAR 300
+- العربية والإنجليزية مع تخطيط كامل من اليمين إلى اليسار، والتبديل بينهما متاح في أي وقت
+- تصميم متجاوب من شاشات الجوال حتى الشاشات العريضة
 
-**Accounts and checkout**
-- Sign up and sign in with hashed passwords (PBKDF2-SHA256) and HttpOnly session cookies
-- Checkout with shipping details that creates a real order in the database
-- Prices, stock and totals are always computed on the server, stock is reserved in a transaction
-- Stripe Checkout in **test mode** when a key is set in `.env`, with a webhook and return-page confirmation
-- Built-in demo payment when no key is set (card `4242 4242 4242 4242` pays, `4000 0000 0000 0002` is declined)
-- Order history, order timeline, cancel a pending order (stock is restored)
+**الحسابات وإتمام الطلب**
+- إنشاء الحساب وتسجيل الدخول، مع تخزين كلمات المرور بصيغة hash (PBKDF2-SHA256)، واستخدام ملفات cookie للجلسة بخاصية HttpOnly
+- إتمام الطلب ببيانات الشحن، وينشئ ذلك طلبا حقيقيا في قاعدة البيانات
+- يحسب الخادم دائما الأسعار والمخزون والإجماليات، ويحجز المخزون داخل transaction
+- دفع عبر Stripe Checkout في **وضع الاختبار** عند ضبط مفتاح في <span dir="ltr">`.env`</span>، مع تأكيد الدفع عبر webhook وعبر صفحة العودة
+- دفع تجريبي مدمج عند عدم ضبط مفتاح (ينجح الدفع بالبطاقة <span dir="ltr">`4242 4242 4242 4242`</span>، والبطاقة <span dir="ltr">`4000 0000 0000 0002`</span> مرفوضة)
+- سجل الطلبات، وخط زمني لكل طلب، وإلغاء الطلب الذي ينتظر الدفع (مع إعادة المخزون)
 
-**Community**
-- 1 to 5 star ratings with a written review, one per customer per product, editable
-- Verified buyer badge on reviews from real orders
-- Likes on products and on reviews, a saved list of liked products
-- Comments on products
-- **Top 10 reviews** section on the home page, ranked by likes
+**المجتمع**
+- تقييم من 1 إلى 5 نجوم مع مراجعة مكتوبة، تقييم واحد لكل عميل على كل منتج، ويمكن تعديله
+- شارة المشتري الموثق على التقييمات الصادرة عن طلبات حقيقية
+- إعجابات على المنتجات وعلى التقييمات، وقائمة محفوظة بالمنتجات المفضلة
+- تعليقات على المنتجات
+- قسم **أفضل 10 تقييمات** في الصفحة الرئيسية، مرتبة حسب الإعجابات
 
-**Admin panel** (role protected on the server)
-- Dashboard: revenue, orders, average order, customers, 14 day sales chart, top products, low stock, recent orders
-- Products: create, edit, delete, image upload or URL, English and Arabic fields, stock, featured, active
-- Categories, orders with status changes (pending, paid, shipped, delivered, cancelled), customers and roles
-- Review moderation (hide, show, delete) and comment moderation
+**لوحة الإدارة** (محمية بالصلاحيات على الخادم)
+- لوحة المتابعة: الإيرادات، والطلبات، ومتوسط الطلب، والعملاء، ومخطط مبيعات 14 يوما، والمنتجات الأكثر مبيعا، والمخزون المنخفض، وأحدث الطلبات
+- المنتجات: إنشاء وتعديل وحذف، ورفع صورة أو وضع رابطها، وحقول بالإنجليزية والعربية، والمخزون، وتمييز المنتج، وتفعيله
+- الفئات، والطلبات مع تغيير حالتها (بانتظار الدفع، مدفوع، تم الشحن، تم التوصيل، ملغي)، والعملاء وصلاحياتهم
+- الإشراف على التقييمات (إخفاء، إظهار، حذف) والإشراف على التعليقات
 
-**Security** (details in [SECURITY.md](SECURITY.md))
-- Request firewall: blocks scanner and attack tools by user agent, probe paths (`/.env`, `/.git`, `wp-login.php`, ...),
-  path traversal, SQL injection and XSS signatures, prototype pollution and script payloads in JSON
-- Rate limits for the API, for writes and for sign-in, account lockout after five wrong passwords,
-  automatic bans for repeat offenders
-- Parameterised SQL everywhere, escaped output, strict Content Security Policy, CSRF checks,
-  HSTS and modern security headers, image uploads checked by file signature
-- `robots.txt`, `/.well-known/security.txt` and a designed 404 page
+**الأمان** (التفاصيل في [SECURITY.md](SECURITY.md))
+- جدار حماية للطلبات: يحظر أدوات الفحص والهجوم بناء على user agent، ومسارات الاستكشاف (<span dir="ltr">`/.env`</span>، <span dir="ltr">`/.git`</span>، `wp-login.php`، ...)،
+  وتواقيع path traversal وSQL injection وXSS، وprototype pollution، وpayloads تحوي سكربتات داخل JSON
+- تحديد معدل الطلبات (rate limit) لـ API ولعمليات الكتابة ولتسجيل الدخول، وقفل الحساب بعد خمس كلمات مرور خاطئة،
+  وحظر تلقائي لمن يكرر المخالفة
+- استعلامات SQL ذات معاملات (parameterised) في كل مكان، وتطبيق escaping على المخرجات، وContent Security Policy صارمة، وفحوصات CSRF،
+  وHSTS وترويسات أمان حديثة، والتحقق من الصور المرفوعة عبر توقيع الملف (file signature)
+- ملفا `robots.txt` و<span dir="ltr">`/.well-known/security.txt`</span>، وصفحة 404 مصممة خصيصا
 
-## Quick start
+## البدء السريع
 
-Requires Node.js 22 or newer.
+يتطلب Node.js 22 أو أحدث.
+
+</div>
 
 ```bash
 git clone https://github.com/RiyadhAlotaibi/RiyadhShop.git
@@ -114,22 +118,26 @@ npm install
 npm start
 ```
 
-Open <http://localhost:3000>. On first start the database (`data/riyadhshop.db`) is created and filled with
-demo products, customers, orders, reviews and likes.
+<div dir="rtl">
 
-| Command | What it does |
+افتح <http://localhost:3000>. عند التشغيل الأول تنشأ قاعدة البيانات (`data/riyadhshop.db`) وتمتلئ
+بمنتجات وعملاء وطلبات وتقييمات وإعجابات تجريبية.
+
+| الأمر | ما يفعله |
 | --- | --- |
-| `npm start` | Start the store |
-| `npm run dev` | Start with auto reload |
-| `npm run seed` | Delete the database and seed it again |
-| `npm test` | Run the test suite |
-| `npm run lint` | Lint with ESLint |
-| `npm run build:static` | Build the browser-only demo into `dist/` |
-| `npm run preview:static` | Build and serve the static demo locally |
+| `npm start` | تشغيل المتجر |
+| `npm run dev` | التشغيل مع إعادة التحميل التلقائي |
+| `npm run seed` | حذف قاعدة البيانات ثم تعبئتها بالبيانات الأولية من جديد |
+| `npm test` | تشغيل مجموعة الاختبارات |
+| `npm run lint` | فحص الشيفرة بـ ESLint |
+| `npm run build:static` | بناء النسخة التجريبية التي تعمل في المتصفح وحده، ووضع الناتج في <span dir="ltr">`dist/`</span> |
+| `npm run preview:static` | بناء النسخة التجريبية الثابتة وتشغيلها على خادم محلي |
 
-### Stripe test mode
+### وضع الاختبار في Stripe
 
-Copy `.env.example` to `.env` and add your **test** keys from the Stripe dashboard:
+انسخ <span dir="ltr">`.env.example`</span> إلى <span dir="ltr">`.env`</span>، ثم أضف مفاتيح **الاختبار** الخاصة بك من لوحة تحكم Stripe:
+
+</div>
 
 ```bash
 STRIPE_SECRET_KEY=sk_test_...
@@ -137,23 +145,27 @@ STRIPE_WEBHOOK_SECRET=whsec_...   # optional, from "stripe listen"
 PUBLIC_URL=http://localhost:3000
 ```
 
-With a key set, the order page shows **Pay with Stripe** and redirects to Stripe Checkout. Use the Stripe test
-card `4242 4242 4242 4242`. Without a key, the built-in demo payment is used. Keys are read only from `.env`,
-which is ignored by git.
+<div dir="rtl">
 
-## Tech stack
+عند ضبط المفتاح، تعرض صفحة الطلب زر **ادفع عبر Stripe** (Pay with Stripe) الذي ينقلك إلى Stripe Checkout. استخدم بطاقة الاختبار الخاصة بـ Stripe
+<span dir="ltr">`4242 4242 4242 4242`</span>. وبدون مفتاح يعمل الدفع التجريبي المدمج. يقرأ المتجر المفاتيح من <span dir="ltr">`.env`</span> فقط،
+وهو ملف يتجاهله git.
 
-| Layer | Choice |
+## التقنيات المستخدمة
+
+| الطبقة | الاختيار |
 | --- | --- |
-| Server | Node.js, Express 4 |
-| Database | SQLite (better-sqlite3 on the server, sql.js in the browser demo) |
-| Payments | Stripe Checkout (test mode), built-in demo payment |
-| Frontend | Vanilla JavaScript modules, hash router, no build step |
-| Styling | Hand-written CSS, Inter, Instrument Serif and IBM Plex Sans Arabic |
-| Tests | node:test against the real server and the sql.js backend |
-| CI | GitHub Actions: lint, test, static build, Pages deploy |
+| الخادم | Node.js، Express 4 |
+| قاعدة البيانات | SQLite (better-sqlite3 على الخادم، وsql.js في النسخة التجريبية داخل المتصفح) |
+| المدفوعات | Stripe Checkout (وضع الاختبار)، ودفع تجريبي مدمج |
+| الواجهة الأمامية | وحدات Vanilla JavaScript، وhash router، دون خطوة بناء |
+| التنسيق | CSS مكتوب يدويا، وInter وInstrument Serif وIBM Plex Sans Arabic |
+| الاختبارات | node:test على الخادم الحقيقي وعلى backend المبني على sql.js |
+| CI | GitHub Actions: فحص lint، والاختبارات، وبناء النسخة الثابتة، والنشر على Pages |
 
-## Project structure
+## هيكل المشروع
+
+</div>
 
 ```
 server/       Express app, SQLite adapter, Stripe, security firewall
@@ -164,15 +176,17 @@ test/         Auth, orders, admin guard, reviews and likes, security, static dem
 docs/         Screenshots
 ```
 
-The API router in `shared/api.js` is written once and runs in two places: behind Express on the server and
-inside the browser for the GitHub Pages demo, on top of the same database interface.
+<div dir="rtl">
 
-## Image credits
+يحتوي `shared/api.js` على API router مكتوب مرة واحدة، ويعمل في مكانين: خلف Express على الخادم،
+وداخل المتصفح في النسخة التجريبية على GitHub Pages، وفي الحالتين فوق واجهة قاعدة البيانات نفسها.
 
-All product photos are from [Unsplash](https://unsplash.com) and used under the
-[Unsplash License](https://unsplash.com/license). Thank you to the photographers.
+## حقوق الصور
 
-| Product | Photo |
+جميع صور المنتجات من [Unsplash](https://unsplash.com)، وهي مستخدمة بموجب
+[Unsplash License](https://unsplash.com/license). شكرا للمصورين.
+
+| المنتج | الصورة |
 | --- | --- |
 | Aura Wireless Headphones | [C D-X](https://unsplash.com/photos/PDX_a_82obo) |
 | Studio Monitor Headphones | [Kiran CK](https://unsplash.com/photos/LSNJ-pltdu8) |
@@ -201,6 +215,8 @@ All product photos are from [Unsplash](https://unsplash.com) and used under the
 | Porcelain Teapot | [AMAL MK](https://unsplash.com/photos/IFPMKh8C02I) |
 | Home Espresso Machine | [Kevin Schmid](https://unsplash.com/photos/ftA71vetxuo) |
 
-## License
+## الترخيص
 
-[MIT](LICENSE) - Copyright (c) 2026 Riyadh Alotaibi
+ترخيص [MIT](LICENSE) - Copyright (c) 2026 Riyadh Alotaibi
+
+</div>
